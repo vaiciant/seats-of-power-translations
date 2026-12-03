@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobi",
   "ui.m.lobby.note": "Membeli pengaruh: {v} per bulan dengan pengaturan ini.",
   "ui.m.auto": "Berjalan sendiri: perawatan dulu, lalu staf. Geser slider untuk mengambil alih.",
-  "ui.m.manual": "Anda yang menjalankannya. Jika uang kurang, semuanya dipangkas bersama.",
+  "ui.m.manual": "Anda yang menjalankannya. Jika uang kurang, staf dipangkas lebih dulu sebelum perawatan.",
   "ui.m.auto.button": "Biarkan berjalan sendiri",
   "ui.m.locked": "Hanya pemerintah yang menjalankan gedung ini. Selama Anda di luar pemerintahan, gedung berjalan sendiri.",
   "ui.col.setting": "Pengaturan",

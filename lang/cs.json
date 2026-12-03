@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbing",
   "ui.m.lobby.note": "Kupuje vliv: {v} měsíčně při tomto nastavení.",
   "ui.m.auto": "Běží samo: nejdřív údržba, pak personál. Posunutím posuvníku řízení převezmete.",
-  "ui.m.manual": "Řídíte to vy. Když peníze nestačí, všechno se úměrně sníží.",
+  "ui.m.manual": "Řídíte to vy. Když peníze nestačí, škrtá se nejdřív personál a až potom údržba.",
   "ui.m.auto.button": "Nechat běžet samo",
   "ui.m.locked": "Tuto budovu řídí jen vláda. Dokud jste mimo vládu, běží sama.",
   "ui.col.setting": "Nastavení",

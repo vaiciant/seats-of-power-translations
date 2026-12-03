@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbywerk",
   "ui.m.lobby.note": "Koopt invloed: {v} per maand bij deze instelling.",
   "ui.m.auto": "Draait vanzelf: eerst onderhoud, dan personeel. Verschuif een schuifregelaar om het zelf over te nemen.",
-  "ui.m.manual": "Jij beheert het. Als het geld tekortschiet, wordt alles in gelijke mate teruggeschroefd.",
+  "ui.m.manual": "Jij beheert het. Als het geld tekortschiet, wordt eerst op personeel bezuinigd en pas daarna op onderhoud.",
   "ui.m.auto.button": "Laat het vanzelf draaien",
   "ui.m.locked": "Alleen de regering beheert dit gebouw. Zolang je niet regeert, draait het vanzelf.",
   "ui.col.setting": "Instelling",

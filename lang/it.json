@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbying",
   "ui.m.lobby.note": "Compra influenza: {v} al mese con questa impostazione.",
   "ui.m.auto": "Va da sé: prima la manutenzione, poi il personale. Muovi un cursore per prendere il controllo.",
-  "ui.m.manual": "Lo gestisci tu. Se manca denaro, tutto viene ridotto in proporzione.",
+  "ui.m.manual": "Lo gestisci tu. Se manca denaro, si taglia il personale prima della manutenzione.",
   "ui.m.auto.button": "Lascia fare da sé",
   "ui.m.locked": "Solo il governo gestisce questo edificio. Finché sei fuori dal governo va da sé.",
   "ui.col.setting": "Impostazione",
