@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbying",
   "ui.m.lobby.note": "Buys influence: {v} a month at this setting.",
   "ui.m.auto": "Runs itself: maintenance first, then staff. Move a slider to take over.",
-  "ui.m.manual": "You run it. If money falls short, staff is cut before maintenance.",
+  "ui.m.manual": "You run it. If money falls short, staff is cut down to half before maintenance is touched.",
   "ui.m.auto.button": "Let it run itself",
   "ui.m.locked": "Only the government runs this building. While you are out of government it runs itself.",
   "ui.col.setting": "Setting",

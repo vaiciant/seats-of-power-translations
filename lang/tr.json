@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobicilik",
   "ui.m.lobby.note": "Nüfuz satın alır: bu ayarla ayda {v}.",
   "ui.m.auto": "Kendi kendine işler: önce bakım, sonra personel. Devralmak için bir kaydırıcıyı oynatın.",
-  "ui.m.manual": "Siz yönetirsiniz. Para yetmezse önce personel, sonra bakım kısılır.",
+  "ui.m.manual": "Siz yönetirsiniz. Para yetmezse bakıma dokunulmadan önce personel yarıya kadar kısılır.",
   "ui.m.auto.button": "Kendi kendine işlesin",
   "ui.m.locked": "Bu binayı yalnızca hükümet yönetir. Hükümet dışındayken kendi kendine işler.",
   "ui.col.setting": "Ayar",

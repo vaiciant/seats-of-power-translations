@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbing",
   "ui.m.lobby.note": "Kupuje wpływy: {v} miesięcznie przy tym ustawieniu.",
   "ui.m.auto": "Działa sam: najpierw utrzymanie, potem personel. Przesuń suwak, aby przejąć stery.",
-  "ui.m.manual": "Ty tym kierujesz. Gdy zabraknie pieniędzy, najpierw tnie się personel, a dopiero potem utrzymanie.",
+  "ui.m.manual": "Ty tym kierujesz. Gdy zabraknie pieniędzy, personel tnie się do połowy, zanim ruszy się utrzymanie.",
   "ui.m.auto.button": "Niech działa sam",
   "ui.m.locked": "Tym budynkiem kieruje tylko rząd. Dopóki jesteś poza rządem, działa sam.",
   "ui.col.setting": "Ustawienie",

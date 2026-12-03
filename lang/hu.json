@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbizás",
   "ui.m.lobby.note": "Befolyást vásárol: {v} havonta ezen a beállításon.",
   "ui.m.auto": "Magától fut: előbb a karbantartás, aztán a személyzet. Mozdíts meg egy csúszkát, hogy átvedd.",
-  "ui.m.manual": "Te irányítod. Ha nem elég a pénz, előbb a személyzetből faragnak le, csak utána a karbantartásból.",
+  "ui.m.manual": "Te irányítod. Ha nem elég a pénz, a személyzetet a feléig csökkentik, mielőtt a karbantartáshoz nyúlnának.",
   "ui.m.auto.button": "Hadd fusson magától",
   "ui.m.locked": "Ezt az épületet csak a kormány irányítja. Amíg nem vagy kormányon, magától fut.",
   "ui.col.setting": "Beállítás",

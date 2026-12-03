@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbyarbeit",
   "ui.m.lobby.note": "Kauft Einfluss: {v} pro Monat bei dieser Einstellung.",
   "ui.m.auto": "Läuft von selbst: erst Instandhaltung, dann Personal. Bewege einen Regler, um selbst zu übernehmen.",
-  "ui.m.manual": "Du führst es selbst. Wenn das Geld knapp wird, wird beim Personal vor der Instandhaltung gekürzt.",
+  "ui.m.manual": "Du führst es selbst. Wenn das Geld knapp wird, wird das Personal bis auf die Hälfte gekürzt, bevor die Instandhaltung angetastet wird.",
   "ui.m.auto.button": "Von selbst laufen lassen",
   "ui.m.locked": "Nur die Regierung führt dieses Gebäude. Solange du nicht regierst, läuft es von selbst.",
   "ui.col.setting": "Einstellung",

@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobbying",
   "ui.m.lobby.note": "Achète de l'influence : {v} par mois à ce réglage.",
   "ui.m.auto": "Tourne tout seul : entretien d'abord, puis personnel. Bougez un curseur pour reprendre la main.",
-  "ui.m.manual": "C'est vous qui gérez. Si l'argent manque, le personnel est réduit avant l'entretien.",
+  "ui.m.manual": "C'est vous qui gérez. Si l'argent manque, le personnel est réduit jusqu'à la moitié avant de toucher à l'entretien.",
   "ui.m.auto.button": "Laisser tourner tout seul",
   "ui.m.locked": "Seul le gouvernement gère ce bâtiment. Hors du gouvernement, il tourne tout seul.",
   "ui.col.setting": "Réglage",

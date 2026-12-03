@@ -67,7 +67,7 @@
   "ui.m.lobby": "Cabildeo",
   "ui.m.lobby.note": "Compra influencia: {v} al mes con este ajuste.",
   "ui.m.auto": "Va solo: primero el mantenimiento, luego el personal. Mueve un control para tomar el mando.",
-  "ui.m.manual": "Tú lo diriges. Si falta dinero, se recorta el personal antes que el mantenimiento.",
+  "ui.m.manual": "Tú lo diriges. Si falta dinero, el personal se recorta hasta la mitad antes de tocar el mantenimiento.",
   "ui.m.auto.button": "Que vaya solo",
   "ui.m.locked": "Solo el gobierno dirige este edificio. Mientras estés fuera del gobierno va solo.",
   "ui.col.setting": "Ajuste",

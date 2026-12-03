@@ -67,7 +67,7 @@
   "ui.m.lobby": "Lobby",
   "ui.m.lobby.note": "Compra influência: {v} por mês neste ajuste.",
   "ui.m.auto": "Funciona sozinho: primeiro a manutenção, depois o pessoal. Mexa em um controle para assumir.",
-  "ui.m.manual": "Você administra. Se faltar dinheiro, o pessoal é cortado antes da manutenção.",
+  "ui.m.manual": "Você administra. Se faltar dinheiro, o pessoal é cortado até a metade antes de mexer na manutenção.",
   "ui.m.auto.button": "Deixar funcionar sozinho",
   "ui.m.locked": "Só o governo administra este prédio. Enquanto você estiver fora do governo, ele funciona sozinho.",
   "ui.col.setting": "Ajuste",
