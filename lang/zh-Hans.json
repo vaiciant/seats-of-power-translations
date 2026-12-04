@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "支持这项措施",
   "ui.mob.panel.against": "反对这项措施",
   "ui.mob.panel.bill": "这项措施现在（或不久前）是一项法案：计入本党本周的活动。",
-  "ui.mob.panel.agenda": "没有法案涉及此项：这是一次长期活动，持续{n}个月，与法案活动同时进行。",
+  "ui.mob.panel.agenda": "这是一次长期活动，持续{n}个月，与法案活动同时进行。",
   "ui.mob.panel.why": "现在不行：{why}。",
   "ui.hq.works": "在建工程：{level}，还剩{n}个月。",
   "event.seats_vote_cut_many": "当天举行{count}场选举之后，本党共不得不关闭{n}个地方办事处，覆盖人口{cover}%（{detail}）。",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "对{group}在{law}上的承诺已兑现：他们的忠诚度略有提高。",
   "event.seats_promise_broken": "对{group}在{law}上的承诺未能按时兑现：他们的忠诚度下降{loss}。",
   "event.seats_vanity.house": "政府大楼{place}：领导人已开始建造{wing}。",
-  "event.seats_vanity.palace": "君主宫殿{place}：领导人已开始建造{wing}。"
+  "event.seats_vanity.palace": "君主宫殿{place}：领导人已开始建造{wing}。",
+  "ui.m.next": "下月起{pct}",
+  "ui.hq.fund.parts": "党总部：{hq} · 筹款：{raise}",
+  "ui.hq.fund.noraise": "党总部：{hq} · 筹款：本月未进行"
 }

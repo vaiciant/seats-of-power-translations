@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Kampány ezen intézkedés mellett",
   "ui.mob.panel.against": "Kampány ellene",
   "ui.mob.panel.bill": "Ez az intézkedés törvényjavaslat (vagy a közelmúltban az volt): a párt heti kampányának számít.",
-  "ui.mob.panel.agenda": "Egyetlen javaslat sem kéri ezt: hosszú kampány, hónap: {n}, a javaslatokról szóló kampányok mellett.",
+  "ui.mob.panel.agenda": "Hosszú kampány, hónap: {n}, a javaslatokról szóló kampányok mellett.",
   "ui.mob.panel.why": "Most nem: {why}.",
   "ui.hq.works": "Építkezés folyamatban: {level}, hátra: {n} hónap.",
   "event.seats_vote_cut_many": "Az aznap tartott választások (száma: {count}) után a pártnak összesen ennyi helyi irodát kellett bezárnia: {n}, a lakosság {cover}%-ának elérése mellett ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "A(z) {group} csoportnak tett, {law} tárgyú ígéret teljesült: egy kicsit lojálisabbak.",
   "event.seats_promise_broken": "A(z) {group} csoportnak tett, {law} tárgyú ígéret nem teljesült időben: a lojalitásuk {loss} ponttal csökken.",
   "event.seats_vanity.house": "Kormányzati székház{place}: a vezető megkezdte a munkát ezen: {wing}.",
-  "event.seats_vanity.palace": "Uralkodói palota{place}: a vezető megkezdte a munkát ezen: {wing}."
+  "event.seats_vanity.palace": "Uralkodói palota{place}: a vezető megkezdte a munkát ezen: {wing}.",
+  "ui.m.next": "{pct} a következő hónaptól",
+  "ui.hq.fund.parts": "Pártközpont: {hq} · Pénzgyűjtés: {raise}",
+  "ui.hq.fund.noraise": "Pártközpont: {hq} · Pénzgyűjtés: ebben a hónapban nem"
 }

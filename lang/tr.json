@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Bu madde lehine kampanya",
   "ui.mob.panel.against": "Buna karşı kampanya",
   "ui.mob.panel.bill": "Bu madde bir tasarı (ya da yakınlarda öyleydi): partinin haftalık kampanyası sayılır.",
-  "ui.mob.panel.agenda": "Hiçbir tasarı bunu istemiyor: {n} ay sahada uzun bir kampanya, tasarı kampanyalarının yanında.",
+  "ui.mob.panel.agenda": "{n} ay sahada uzun bir kampanya, tasarı kampanyalarının yanında.",
   "ui.mob.panel.why": "Şimdi olmaz: {why}.",
   "ui.hq.works": "Süren inşaat: {level}, {n} ay kaldı.",
   "event.seats_vote_cut_many": "O gün yapılan {count} seçimin ardından parti, ulaşılan nüfusun %{cover}'inden toplam {n} yerel bürosunu kapatmak zorunda kaldı ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "{group} grubuna {law} konusunda verilen söz tutuldu: biraz daha sadıklar.",
   "event.seats_promise_broken": "{group} grubuna {law} konusunda verilen söz zamanında tutulmadı: sadakatleri {loss} düşüyor.",
   "event.seats_vanity.house": "Hükümet binası{place}: lider {wing} için inşaat başlattı.",
-  "event.seats_vanity.palace": "Hükümdarın sarayı{place}: lider {wing} için inşaat başlattı."
+  "event.seats_vanity.palace": "Hükümdarın sarayı{place}: lider {wing} için inşaat başlattı.",
+  "ui.m.next": "gelecek aydan itibaren {pct}",
+  "ui.hq.fund.parts": "Parti genel merkezi: {hq} · Fon topla: {raise}",
+  "ui.hq.fund.noraise": "Parti genel merkezi: {hq} · Fon topla: bu ay yok"
 }

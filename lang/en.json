@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Campaign for this measure",
   "ui.mob.panel.against": "Campaign against it",
   "ui.mob.panel.bill": "This measure is (or was lately) a bill: it counts as the party's campaign of the week.",
-  "ui.mob.panel.agenda": "No bill asks for this: a long campaign, {n} month(s) out, next to the campaigns on bills.",
+  "ui.mob.panel.agenda": "A long campaign: {n} month(s) out, next to the campaigns on bills.",
   "ui.mob.panel.why": "Not now: {why}.",
   "ui.hq.works": "Works under way: {level}, {n} month(s) left.",
   "event.seats_vote_cut_many": "After the {count} elections held that day the party had to close {n} local office(s) in all, from {cover}% of the population reached ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "The promise to {group} on {law} has been kept: they are a little more loyal.",
   "event.seats_promise_broken": "The promise to {group} on {law} was not kept in time: their loyalty falls by {loss}.",
   "event.seats_vanity.house": "Government house{place}: the leader has started works on the {wing}.",
-  "event.seats_vanity.palace": "Monarch's palace{place}: the leader has started works on the {wing}."
+  "event.seats_vanity.palace": "Monarch's palace{place}: the leader has started works on the {wing}.",
+  "ui.m.next": "{pct} from next month",
+  "ui.hq.fund.parts": "Party headquarters: {hq} · Raise funds: {raise}",
+  "ui.hq.fund.noraise": "Party headquarters: {hq} · Raise funds: not this month"
 }

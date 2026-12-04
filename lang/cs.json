@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Kampaň pro toto opatření",
   "ui.mob.panel.against": "Kampaň proti němu",
   "ui.mob.panel.bill": "Toto opatření je (nebo donedávna bylo) návrhem zákona: počítá se jako kampaň týdne strany.",
-  "ui.mob.panel.agenda": "Žádný návrh o to nežádá: dlouhá kampaň, měs.: {n}, vedle kampaní k návrhům.",
+  "ui.mob.panel.agenda": "Dlouhá kampaň, měs.: {n}, vedle kampaní k návrhům.",
   "ui.mob.panel.why": "Teď ne: {why}.",
   "ui.hq.works": "Probíhají práce: {level}, zbývá měs.: {n}.",
   "event.seats_vote_cut_many": "Po volbách konaných toho dne (počet: {count}) musela strana celkem zavřít místní kanceláře: {n}, při dosahu na {cover} % obyvatel ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "Slib skupině {group} ohledně {law} byl splněn: jsou o něco loajálnější.",
   "event.seats_promise_broken": "Slib skupině {group} ohledně {law} nebyl splněn včas: jejich loajalita klesá o {loss}.",
   "event.seats_vanity.house": "Sídlo vlády{place}: vůdce zahájil práce na objektu: {wing}.",
-  "event.seats_vanity.palace": "Monarchův palác{place}: vůdce zahájil práce na objektu: {wing}."
+  "event.seats_vanity.palace": "Monarchův palác{place}: vůdce zahájil práce na objektu: {wing}.",
+  "ui.m.next": "{pct} od příštího měsíce",
+  "ui.hq.fund.parts": "Sídlo strany: {hq} · Získat prostředky: {raise}",
+  "ui.hq.fund.noraise": "Sídlo strany: {hq} · Získat prostředky: tento měsíc ne"
 }

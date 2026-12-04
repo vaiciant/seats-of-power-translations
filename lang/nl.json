@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Campagne voor deze maatregel",
   "ui.mob.panel.against": "Campagne ertegen",
   "ui.mob.panel.bill": "Deze maatregel is (of was onlangs) een wetsvoorstel: hij telt als de campagne van de week van de partij.",
-  "ui.mob.panel.agenda": "Geen voorstel vraagt hierom: een lange campagne, {n} maanden op pad, naast de campagnes over voorstellen.",
+  "ui.mob.panel.agenda": "Een lange campagne, {n} maanden op pad, naast de campagnes over voorstellen.",
   "ui.mob.panel.why": "Nu niet: {why}.",
   "ui.hq.works": "Lopende werken: {level}, nog {n} maanden.",
   "event.seats_vote_cut_many": "Na de {count} verkiezingen op die dag moest de partij in totaal {n} lokaal kantoor of kantoren sluiten, bij {cover}% van de bevolking bereikt ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "De belofte aan {group} over {law} is nagekomen: ze zijn iets loyaler.",
   "event.seats_promise_broken": "De belofte aan {group} over {law} is niet op tijd nagekomen: hun loyaliteit daalt met {loss}.",
   "event.seats_vanity.house": "Regeringsgebouw{place}: de leider is begonnen met werken aan: {wing}.",
-  "event.seats_vanity.palace": "Paleis van de monarch{place}: de leider is begonnen met werken aan: {wing}."
+  "event.seats_vanity.palace": "Paleis van de monarch{place}: de leider is begonnen met werken aan: {wing}.",
+  "ui.m.next": "{pct} vanaf volgende maand",
+  "ui.hq.fund.parts": "Partijhoofdkwartier: {hq} · Geld inzamelen: {raise}",
+  "ui.hq.fund.noraise": "Partijhoofdkwartier: {hq} · Geld inzamelen: deze maand niet"
 }

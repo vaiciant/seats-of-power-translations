@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "この施策に賛成するキャンペーン",
   "ui.mob.panel.against": "この施策に反対するキャンペーン",
   "ui.mob.panel.bill": "この施策は現在（または最近）法案になっている。今週の党のキャンペーンとして数えられる。",
-  "ui.mob.panel.agenda": "これを求める法案はない。長期キャンペーン、{n}か月間、法案キャンペーンと並行。",
+  "ui.mob.panel.agenda": "長期キャンペーン、{n}か月間、法案キャンペーンと並行。",
   "ui.mob.panel.why": "今は不可：{why}。",
   "ui.hq.works": "進行中の工事：{level}、残り{n}か月。",
   "event.seats_vote_cut_many": "同日に行われた{count}件の選挙の後、人口の{cover}%に到達していた党は、合計{n}か所の地方事務所を閉鎖せざるを得なかった（{detail}）。",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "{group}への{law}に関する約束が果たされた。忠誠が少し上がった。",
   "event.seats_promise_broken": "{group}への{law}に関する約束が期限内に果たされなかった。忠誠が{loss}下がる。",
   "event.seats_vanity.house": "政府庁舎{place}：指導者が{wing}の工事を始めた。",
-  "event.seats_vanity.palace": "君主の宮殿{place}：指導者が{wing}の工事を始めた。"
+  "event.seats_vanity.palace": "君主の宮殿{place}：指導者が{wing}の工事を始めた。",
+  "ui.m.next": "来月から{pct}",
+  "ui.hq.fund.parts": "党本部：{hq} · 資金集め：{raise}",
+  "ui.hq.fund.noraise": "党本部：{hq} · 資金集め：今月はなし"
 }

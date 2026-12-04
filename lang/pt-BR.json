@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Campanha a favor desta medida",
   "ui.mob.panel.against": "Campanha contra",
   "ui.mob.panel.bill": "Esta medida é (ou foi há pouco) um projeto de lei: conta como a campanha da semana do partido.",
-  "ui.mob.panel.agenda": "Nenhum projeto a pede: uma campanha longa, {n} mês(es) na rua, junto com as campanhas sobre projetos.",
+  "ui.mob.panel.agenda": "Uma campanha longa, {n} mês(es) na rua, junto com as campanhas sobre projetos.",
   "ui.mob.panel.why": "Agora não: {why}.",
   "ui.hq.works": "Obras em andamento: {level}, faltam {n} mês(es).",
   "event.seats_vote_cut_many": "Depois das {count} eleições realizadas naquele dia o partido teve de fechar {n} escritório(s) local(is) no total, com {cover}% da população alcançada ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "A promessa a {group} sobre {law} foi cumprida: eles estão um pouco mais leais.",
   "event.seats_promise_broken": "A promessa a {group} sobre {law} não foi cumprida a tempo: a lealdade deles cai {loss}.",
   "event.seats_vanity.house": "Casa de governo{place}: o líder começou obras em {wing}.",
-  "event.seats_vanity.palace": "Palácio do monarca{place}: o líder começou obras em {wing}."
+  "event.seats_vanity.palace": "Palácio do monarca{place}: o líder começou obras em {wing}.",
+  "ui.m.next": "{pct} a partir do próximo mês",
+  "ui.hq.fund.parts": "Sede do partido: {hq} · Arrecadar fundos: {raise}",
+  "ui.hq.fund.noraise": "Sede do partido: {hq} · Arrecadar fundos: não este mês"
 }

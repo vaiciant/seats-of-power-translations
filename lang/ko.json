@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "이 조치 찬성 캠페인",
   "ui.mob.panel.against": "이 조치 반대 캠페인",
   "ui.mob.panel.bill": "이 조치는 현재(또는 최근) 법안이다. 이번 주 당의 캠페인으로 센다.",
-  "ui.mob.panel.agenda": "이를 요구하는 법안은 없다: 장기 캠페인, {n}개월간, 법안 캠페인과 나란히.",
+  "ui.mob.panel.agenda": "장기 캠페인, {n}개월간, 법안 캠페인과 나란히.",
   "ui.mob.panel.why": "지금은 안 된다: {why}.",
   "ui.hq.works": "진행 중인 공사: {level}, {n}개월 남음.",
   "event.seats_vote_cut_many": "같은 날 치러진 선거 {count}건 후, 인구의 {cover}%에 닿아 있던 당은 지역 사무소 총 {n}곳을 닫아야 했다({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "{group}에 한 {law} 약속이 지켜졌다. 충성도가 조금 올랐다.",
   "event.seats_promise_broken": "{group}에 한 {law} 약속이 기한 내 지켜지지 않았다. 충성도가 {loss} 떨어진다.",
   "event.seats_vanity.house": "정부 청사{place}: 지도자가 {wing} 공사를 시작했다.",
-  "event.seats_vanity.palace": "군주의 궁전{place}: 지도자가 {wing} 공사를 시작했다."
+  "event.seats_vanity.palace": "군주의 궁전{place}: 지도자가 {wing} 공사를 시작했다.",
+  "ui.m.next": "다음 달부터 {pct}",
+  "ui.hq.fund.parts": "당 본부: {hq} · 모금: {raise}",
+  "ui.hq.fund.noraise": "당 본부: {hq} · 모금: 이번 달 없음"
 }

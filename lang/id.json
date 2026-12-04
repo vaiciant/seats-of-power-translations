@@ -451,7 +451,7 @@
   "ui.mob.panel.for": "Berkampanye untuk ketentuan ini",
   "ui.mob.panel.against": "Berkampanye menentangnya",
   "ui.mob.panel.bill": "Ketentuan ini adalah (atau baru-baru ini menjadi) sebuah RUU: dihitung sebagai kampanye partai minggu ini.",
-  "ui.mob.panel.agenda": "Tidak ada RUU yang meminta ini: kampanye panjang, {n} bulan di lapangan, berdampingan dengan kampanye untuk RUU.",
+  "ui.mob.panel.agenda": "Kampanye panjang, {n} bulan di lapangan, berdampingan dengan kampanye untuk RUU.",
   "ui.mob.panel.why": "Belum bisa: {why}.",
   "ui.hq.works": "Pekerjaan berjalan: {level}, sisa {n} bulan.",
   "event.seats_vote_cut_many": "Setelah {count} pemilu yang digelar hari itu, partai harus menutup {n} kantor lokal seluruhnya, dari {cover}% penduduk yang terjangkau ({detail}).",
@@ -595,5 +595,8 @@
   "event.seats_promise_kept": "Janji kepada {group} soal {law} telah ditepati: mereka sedikit lebih loyal.",
   "event.seats_promise_broken": "Janji kepada {group} soal {law} tidak ditepati tepat waktu: loyalitas mereka turun {loss}.",
   "event.seats_vanity.house": "Gedung pemerintahan{place}: pemimpin telah memulai pekerjaan pada {wing}.",
-  "event.seats_vanity.palace": "Istana raja{place}: pemimpin telah memulai pekerjaan pada {wing}."
+  "event.seats_vanity.palace": "Istana raja{place}: pemimpin telah memulai pekerjaan pada {wing}.",
+  "ui.m.next": "{pct} mulai bulan depan",
+  "ui.hq.fund.parts": "Markas besar partai: {hq} · Galang dana: {raise}",
+  "ui.hq.fund.noraise": "Markas besar partai: {hq} · Galang dana: belum bulan ini"
 }
