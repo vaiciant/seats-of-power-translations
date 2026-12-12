@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Ogni ufficio va dove aggiunge di più. Con l'espansione automatica attiva non c'è nulla da confermare.",
   "ui.power.infl.last": "{v} il mese scorso",
   "ui.power.infl.prev": "{v} il mese prima",
-  "ui.power.infl.note": "L'influenza va da 0 a 100. Ogni mese il gioco la porta verso un livello fissato da consenso e coesione; campagne, disegni di legge e lobbying la muovono nel frattempo.",
+  "ui.power.infl.note": "L'influenza va da 0 a 100. Ogni mese si avvicina a un livello fissato da consenso e coesione; la sede, il lobbying e le campagne la muovono nel frattempo.",
   "ui.mob": "Mobilita la base",
   "ui.mob.lead": "Manda gli attivisti a favore o contro una legge. Nessun voto in parlamento cambia: a muoversi è ciò che la gente ne pensa.",
   "ui.mob.nohq": "Il partito ha bisogno di una sede e di uffici locali prima di poter scendere in piazza.",

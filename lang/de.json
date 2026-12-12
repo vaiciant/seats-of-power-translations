@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Jedes Büro kommt dorthin, wo es am meisten bringt. Bei eingeschaltetem automatischem Ausbau gibt es nichts zu bestätigen.",
   "ui.power.infl.last": "{v} letzten Monat",
   "ui.power.infl.prev": "{v} im Monat davor",
-  "ui.power.infl.note": "Einfluss reicht von 0 bis 100. Das Spiel zieht ihn jeden Monat zu einem Niveau hin, das von Unterstützung und Zusammenhalt bestimmt wird; Kampagnen, Gesetzentwürfe und Lobbyarbeit bewegen ihn dazwischen.",
+  "ui.power.infl.note": "Einfluss reicht von 0 bis 100. Jeden Monat bewegt er sich zu einem Niveau hin, das von Unterstützung und Zusammenhalt bestimmt wird; Zentrale, Lobbyarbeit und Kampagnen bewegen ihn dazwischen.",
   "ui.mob": "Die Basis mobilisieren",
   "ui.mob.lead": "Schicke Aktivisten für oder gegen ein Gesetz los. Keine Abstimmung im Parlament ändert sich: Was sich bewegt, ist, was die Leute davon halten.",
   "ui.mob.nohq": "Die Partei braucht eine Zentrale und Ortsbüros, bevor sie etwas auf die Straße tragen kann.",

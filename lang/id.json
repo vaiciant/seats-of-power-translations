@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Setiap kantor ditempatkan di mana ia menambah paling banyak. Dengan perluasan otomatis aktif, tidak ada yang perlu dikonfirmasi.",
   "ui.power.infl.last": "{v} bulan lalu",
   "ui.power.infl.prev": "{v} dua bulan lalu",
-  "ui.power.infl.note": "Pengaruh berkisar dari 0 sampai 100. Game menariknya setiap bulan ke tingkat yang ditentukan oleh dukungan dan kekompakan; kampanye, RUU, dan lobi menggesernya di antaranya.",
+  "ui.power.infl.note": "Pengaruh berkisar dari 0 sampai 100. Setiap bulan nilainya bergerak ke tingkat yang ditentukan oleh dukungan dan kekompakan; markas, lobi, dan kampanye menggesernya di antaranya.",
   "ui.mob": "Gerakkan basis",
   "ui.mob.lead": "Kirim aktivis untuk mendukung atau menentang sebuah undang-undang. Tidak ada suara di parlemen yang berubah: yang bergerak adalah pendapat orang tentangnya.",
   "ui.mob.nohq": "Partai butuh markas besar dan kantor lokal sebelum bisa turun ke jalan.",

@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Chaque permanence va là où elle rapporte le plus. Avec l'expansion automatique, il n'y a rien à confirmer.",
   "ui.power.infl.last": "{v} le mois dernier",
   "ui.power.infl.prev": "{v} le mois précédent",
-  "ui.power.infl.note": "L'influence va de 0 à 100. Le jeu la ramène chaque mois vers un niveau fixé par le soutien et la cohésion ; campagnes, projets de loi et lobbying la déplacent entre-temps.",
+  "ui.power.infl.note": "L'influence va de 0 à 100. Chaque mois, elle se rapproche d'un niveau fixé par le soutien et la cohésion ; le siège, le lobbying et les campagnes la déplacent entre-temps.",
   "ui.mob": "Mobiliser la base",
   "ui.mob.lead": "Envoyez des militants pour ou contre une loi. Aucun vote au parlement ne change : ce qui bouge, c'est ce qu'en pensent les gens.",
   "ui.mob.nohq": "Le parti doit avoir un siège et des permanences locales avant de pouvoir descendre dans la rue.",

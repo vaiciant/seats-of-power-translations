@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Minden iroda oda kerül, ahol a legtöbbet hozzáad. Bekapcsolt automatikus bővítésnél nincs mit megerősíteni.",
   "ui.power.infl.last": "{v} múlt hónapban",
   "ui.power.infl.prev": "{v} egy hónappal korábban",
-  "ui.power.infl.note": "A befolyás 0-tól 100-ig terjed. A játék havonta a támogatottság és az összetartás által megszabott szint felé húzza; a kampányok, törvényjavaslatok és a lobbizás ezek között mozgatják.",
+  "ui.power.infl.note": "A befolyás 0-tól 100-ig terjed. Havonta a támogatottság és az összetartás által megszabott szint felé mozdul; a pártközpont, a lobbizás és a kampányok ezek között mozgatják.",
   "ui.mob": "A bázis mozgósítása",
   "ui.mob.lead": "Küldj aktivistákat az utcára egy törvény mellett vagy ellen. A parlamenti szavazás nem változik: az változik, mit gondolnak róla az emberek.",
   "ui.mob.nohq": "A pártnak pártközpont és helyi irodák kellenek, mielőtt az utcára vihet bármit.",

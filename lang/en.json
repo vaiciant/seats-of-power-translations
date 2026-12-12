@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Each office goes where it adds most. With automatic expansion on there is nothing to confirm.",
   "ui.power.infl.last": "{v} last month",
   "ui.power.infl.prev": "{v} the month before",
-  "ui.power.infl.note": "Influence runs from 0 to 100. The game pulls it every month towards a level set by support and cohesion; campaigns, bills and lobbying move it in between.",
+  "ui.power.infl.note": "Influence runs from 0 to 100. Every month it moves towards a level set by support and cohesion; the headquarters, lobbying and campaigns move it in between.",
   "ui.mob": "Mobilise the base",
   "ui.mob.lead": "Send activists out for or against a law. No vote in parliament changes: what moves is what people think of it.",
   "ui.mob.nohq": "The party needs a headquarters and local offices before it can take anything to the street.",

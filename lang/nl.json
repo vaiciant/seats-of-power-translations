@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Elk kantoor komt waar het het meeste oplevert. Met automatische uitbreiding aan valt er niets te bevestigen.",
   "ui.power.infl.last": "{v} vorige maand",
   "ui.power.infl.prev": "{v} de maand ervoor",
-  "ui.power.infl.note": "Invloed loopt van 0 tot 100. Het spel trekt hem elke maand naar een niveau dat door steun en samenhang wordt bepaald; campagnes, wetsvoorstellen en lobbywerk verschuiven hem ertussenin.",
+  "ui.power.infl.note": "Invloed loopt van 0 tot 100. Elke maand beweegt hij naar een niveau dat door steun en samenhang wordt bepaald; het hoofdkwartier, lobbywerk en campagnes verschuiven hem ertussenin.",
   "ui.mob": "De achterban mobiliseren",
   "ui.mob.lead": "Stuur activisten erop uit voor of tegen een wet. Er verandert geen stem in het parlement: wat beweegt is wat mensen ervan vinden.",
   "ui.mob.nohq": "De partij heeft een hoofdkwartier en lokale kantoren nodig voordat ze iets de straat op kan brengen.",

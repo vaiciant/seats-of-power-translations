@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Her büro en çok katkı sağlayacağı yere gider. Otomatik genişleme açıkken onaylanacak bir şey yoktur.",
   "ui.power.infl.last": "geçen ay {v}",
   "ui.power.infl.prev": "bir önceki ay {v}",
-  "ui.power.infl.note": "Nüfuz 0 ile 100 arasındadır. Oyun onu her ay destek ve uyumun belirlediği bir düzeye doğru çeker; kampanyalar, tasarılar ve lobicilik arada onu oynatır.",
+  "ui.power.infl.note": "Nüfuz 0 ile 100 arasındadır. Her ay destek ve uyumun belirlediği bir düzeye doğru kayar; genel merkez, lobicilik ve kampanyalar arada onu oynatır.",
   "ui.mob": "Tabanı harekete geçir",
   "ui.mob.lead": "Aktivistleri bir yasanın lehine ya da aleyhine sahaya gönderin. Meclisteki oylar değişmez: değişen, insanların yasa hakkında düşündükleridir.",
   "ui.mob.nohq": "Sokağa çıkmadan önce partinin bir genel merkeze ve yerel bürolara ihtiyacı var.",

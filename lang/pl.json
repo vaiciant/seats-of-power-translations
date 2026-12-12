@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Każde biuro powstaje tam, gdzie dodaje najwięcej. Przy włączonej automatycznej rozbudowie nie ma czego potwierdzać.",
   "ui.power.infl.last": "{v} w zeszłym miesiącu",
   "ui.power.infl.prev": "{v} miesiąc wcześniej",
-  "ui.power.infl.note": "Wpływy mieszczą się w skali od 0 do 100. Gra co miesiąc ciągnie je ku poziomowi wyznaczonemu przez poparcie i spójność; kampanie, projekty ustaw i lobbing przesuwają je pomiędzy.",
+  "ui.power.infl.note": "Wpływy mieszczą się w skali od 0 do 100. Co miesiąc zbliżają się do poziomu wyznaczonego przez poparcie i spójność; siedziba, lobbing i kampanie przesuwają je pomiędzy.",
   "ui.mob": "Zmobilizuj bazę",
   "ui.mob.lead": "Wyślij działaczy za ustawą lub przeciw niej. Głosowanie w parlamencie się nie zmienia: zmienia się to, co ludzie o niej myślą.",
   "ui.mob.nohq": "Partia potrzebuje siedziby i lokalnych biur, zanim wyjdzie z czymkolwiek na ulicę.",

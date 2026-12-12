@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Cada oficina va donde más suma. Con la expansión automática activada no hay nada que confirmar.",
   "ui.power.infl.last": "{v} el mes pasado",
   "ui.power.infl.prev": "{v} el mes anterior",
-  "ui.power.infl.note": "La influencia va de 0 a 100. Cada mes el juego la acerca a un nivel que fijan el apoyo y la cohesión; las campañas, los proyectos de ley y el cabildeo la mueven entre medias.",
+  "ui.power.infl.note": "La influencia va de 0 a 100. Cada mes se acerca a un nivel que fijan el apoyo y la cohesión; la sede, el cabildeo y las campañas la mueven entre medias.",
   "ui.mob": "Movilizar a las bases",
   "ui.mob.lead": "Manda activistas a favor o en contra de una ley. No cambia ningún voto en el parlamento: lo que se mueve es lo que la gente piensa de ella.",
   "ui.mob.nohq": "El partido necesita una sede y oficinas locales antes de poder salir a la calle.",

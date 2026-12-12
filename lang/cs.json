@@ -400,7 +400,7 @@
   "ui.office.best.note.auto": "Každá kancelář vznikne tam, kde přidá nejvíc. Při zapnutém automatickém rozšiřování se není co potvrzovat.",
   "ui.power.infl.last": "{v} minulý měsíc",
   "ui.power.infl.prev": "{v} předminulý měsíc",
-  "ui.power.infl.note": "Vliv se pohybuje od 0 do 100. Hra jej každý měsíc táhne k úrovni danou podporou a soudržností; kampaně, návrhy zákonů a lobbing jej posouvají mezitím.",
+  "ui.power.infl.note": "Vliv se pohybuje od 0 do 100. Každý měsíc se posouvá k úrovni dané podporou a soudržností; sídlo, lobbing a kampaně jej posouvají mezitím.",
   "ui.mob": "Mobilizovat základnu",
   "ui.mob.lead": "Pošlete aktivisty do ulic pro zákon nebo proti němu. Hlasování v parlamentu se nemění: mění se to, co si o něm lidé myslí.",
   "ui.mob.nohq": "Strana potřebuje sídlo a místní kanceláře, než může cokoli vynést do ulic.",
